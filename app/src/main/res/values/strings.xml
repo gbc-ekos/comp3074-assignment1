@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Assignment 1</string>
+    <string name="toolbar_title_home">Assignment 1</string>
+    <string name="toolbar_title_about">About</string>
+    <string name="fab_about">About</string>
+    <string name="hours_worked_hint">Number of hours worked</string>
+    <string name="hourly_rate_hint">Hourly rate</string>
+    <string name="tax_rate_hint">Tax rate</string>
+    <string name="pay_label_template">Pay (%1$.2f x %2$.2f)</string>
+    <string name="pay_value_template">$ %1$.2f</string>
+    <string name="overtime_pay_label_template">Overtime pay (%1$.2f x %2$.2f x 1.5)</string>
+    <string name="overtime_pay_value_template">$ %1$.2f</string>
+    <string name="total_pay_label_template">Total Pay (%1$.2f + %2$.2f)</string>
+    <string name="total_pay_value_template">$ %1$.2f</string>
+    <string name="tax_label_template">Tax (%1$.2f x %2$.2f)</string>
+    <string name="tax_value_template">$ %1$.2f</string>
+    <string name="pay_summary_title">Based on provided information</string>
+    <string name="about_title">Assignment 1\nProduced by</string>
+    <string name="about_student_name">Kosenko, Eduard</string>
+    <string name="about_student_id">101480050</string>
+
+</resources>
