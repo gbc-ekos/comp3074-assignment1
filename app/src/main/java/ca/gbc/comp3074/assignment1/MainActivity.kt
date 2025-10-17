@@ -144,7 +144,7 @@ class MainActivity : AppCompatActivity() {
     private fun calcPay() {
         val hours = baseHours.value ?: 0.0
         val rate = inputHourlyRate.value ?: 0.0
-        pay.value = hours * rate;
+        pay.value = hours * rate
     }
 
     private fun calcOvertimePay() {
